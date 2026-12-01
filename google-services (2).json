@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536768287951",
+    "project_id": "chaamas-cfe93",
+    "storage_bucket": "chaamas-cfe93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536768287951:android:df8fe16fdf178573f293ba",
+        "android_client_info": {
+          "package_name": "com.chaamas.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1BwzrTwEBY_xtTXIU4bjUqfiqDogZJ3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
